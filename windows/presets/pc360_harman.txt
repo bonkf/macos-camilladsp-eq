@@ -1,0 +1,21 @@
+# Sennheiser PC 360 G4ME - Oratory1990 Harman Over-Ear
+# Based on Oratory1990's Sennheiser PC37X / GAME ONE Harman preset (acoustically
+# equivalent 50 Ohm open-back Sennheiser chassis + velour pads).
+# Peak gain: -0.13 dBFS @ 20 Hz | Level-matched A/B ref: -9.0 dB (pc360_flat_ab.txt)
+#
+# Multiplayer / onboard-audio tip:
+#   If sub-bass feels too warm for footsteps or motherboard volume headroom is tight,
+#   change Filter 1 from ON to OFF (or lower its gain to 0 dB) and raise Preamp to -5.5 dB
+#   (and pc360_flat_ab.txt to -5.2 dB).
+
+Preamp: -9.5 dB
+Filter 1: ON LSC Fc 50 Hz Gain 4.0 dB Q 0.71
+Filter 2: ON LSC Fc 105 Hz Gain 5.5 dB Q 0.71
+Filter 3: ON PK Fc 210 Hz Gain -2.2 dB Q 0.90
+Filter 4: ON PK Fc 1250 Hz Gain -1.2 dB Q 2.40
+Filter 5: ON PK Fc 1600 Hz Gain 2.5 dB Q 2.00
+Filter 6: ON PK Fc 3000 Hz Gain -1.0 dB Q 3.00
+Filter 7: ON PK Fc 4300 Hz Gain 4.0 dB Q 1.40
+Filter 8: ON PK Fc 4700 Hz Gain -3.8 dB Q 4.50
+Filter 9: ON PK Fc 5850 Hz Gain -3.3 dB Q 3.00
+Filter 10: ON HSC Fc 8000 Hz Gain 2.0 dB Q 0.71

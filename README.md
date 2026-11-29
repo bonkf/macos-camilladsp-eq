@@ -80,3 +80,10 @@ source ~/.zshrc
 ./uninstall.sh
 ```
 Stops both daemons, removes the LaunchAgents, and switches macOS audio output back to direct hardware output.
+
+---
+
+## Windows Counterpart (`windows/`)
+
+For Windows 11 machines (**ROG Ally** on the couch with Schiit Modi 2 → Audeze LCD-2 Classic, and **Gaming PC** with ADAM Audio D3V USB-C + Sennheiser PC 360 G4ME), see [windows/README.md](windows/README.md). It uses **Equalizer APO** with device-scoped presets (`LSC`/`HSC` RBJ parity), zero-admin daily `eq-*` PowerShell helpers (`eq-status`, `eq-compare`, `eq-toggle`, `eq-bind`), and includes the Windows REW measurement guide for the ADAM D3V.
+
