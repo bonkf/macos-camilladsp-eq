@@ -1,0 +1,4 @@
+# ADAM Audio D3V - Flat (Level-Matched A/B Bypass)
+# Preamp will be updated to match the calibrated adam_d3v.txt loudness once measured.
+
+Preamp: 0.0 dB

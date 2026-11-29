@@ -1,0 +1,4 @@
+# Audeze LCD-2 Classic - Flat (Level-Matched A/B Bypass)
+# Matches presets/lcd2c_flat_ab.yml (-7.0 dB flat passthrough)
+
+Preamp: -7.0 dB

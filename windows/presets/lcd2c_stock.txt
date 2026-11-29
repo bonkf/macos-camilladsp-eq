@@ -1,0 +1,15 @@
+# Audeze LCD-2 Classic (Stock Pads) - Oratory1990 Harman Over-Ear
+# 1:1 RBJ biquad match with presets/lcd2c_stock.yml (LSC/HSC with explicit Q)
+# Peak gain: -0.25 dBFS @ 20 Hz | Level-matched A/B ref: -7.0 dB (lcd2c_flat_ab.txt)
+
+Preamp: -8.0 dB
+Filter 1: ON LSC Fc 35 Hz Gain 2.5 dB Q 0.71
+Filter 2: ON LSC Fc 105 Hz Gain 5.5 dB Q 0.71
+Filter 3: ON PK Fc 260 Hz Gain -1.0 dB Q 1.40
+Filter 4: ON PK Fc 770 Hz Gain -2.0 dB Q 2.50
+Filter 5: ON PK Fc 1150 Hz Gain -3.1 dB Q 1.80
+Filter 6: ON HSC Fc 1300 Hz Gain 6.0 dB Q 0.71
+Filter 7: ON PK Fc 2800 Hz Gain -2.6 dB Q 2.00
+Filter 8: ON PK Fc 4200 Hz Gain 2.5 dB Q 0.70
+Filter 9: ON PK Fc 5900 Hz Gain -5.0 dB Q 5.00
+Filter 10: ON HSC Fc 10000 Hz Gain -5.0 dB Q 0.71

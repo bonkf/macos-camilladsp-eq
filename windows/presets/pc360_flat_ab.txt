@@ -1,0 +1,4 @@
+# Sennheiser PC 360 G4ME - Flat (Level-Matched A/B Bypass)
+# Matches pc360_harman.txt perceptual midband level (-9.16 dB 300-3k RMS / -8.95 dB 80-12k pink)
+
+Preamp: -9.0 dB

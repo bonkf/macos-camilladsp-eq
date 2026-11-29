@@ -1,0 +1,6 @@
+# ADAM Audio D3V - Gaming PC Desk Room EQ (Pending UMIK-1 Calibration)
+# Placeholder flat passthrough until REW sweeps (48 kHz, 512k, 6-position grid)
+# are analyzed and room-correction biquads are generated.
+# Rear D3V switches should be set FLAT (Position: Stand/Free, Desk: None, Room: Treated).
+
+Preamp: 0.0 dB
